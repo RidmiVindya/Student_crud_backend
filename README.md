@@ -34,7 +34,6 @@ npm install
    - Copy `.env` file and update the following:
    - `MONGODB_URI` - MongoDB connection string
      - For local MongoDB: `mongodb://localhost:27017/studentcrud`
-     - For MongoDB Atlas: `mongodb+srv://username:password@cluster.mongodb.net/studentcrud`
    - `JWT_SECRET` - Secret key for JWT token generation (use a strong random string in production)
    - `JWT_EXPIRE` - Token expiration time (default: 30d)
 
